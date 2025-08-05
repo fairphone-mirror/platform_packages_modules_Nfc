@@ -69,7 +69,7 @@ public class NfcApplication extends Application {
             }
         }
         // Enabling the NFC client service when device node is presence
-        File file = new File("/dev/nq-nci");
+        File file = new File("/dev/sec-nfc");
         if (file.exists()) {
         if (UserHandle.myUserId() == 0 && isMainProcess) {
             mNfcService = new NfcService(this, new NfcInjector(this, Looper.myLooper()));
