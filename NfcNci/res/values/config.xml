@@ -55,7 +55,8 @@
     <bool name="secure_nfc_default">false</bool>
     <!-- Block list that contains the package names which are not desired to get tag intents -->
     <string-array name="tag_intent_blocked_app_list" translatable="false">
-      <item>com.google.android.tag</item>
+      <!-- Modified by yingsen.zhang T2M 20250924 for FPSW-225 -->
+      <!-- <item>com.google.android.tag</item> -->
       <item>com.android.apps.tag</item>
     </string-array>
     <!-- Use display state callbacks along with screen on/off intent in determining SCREEN_STATE -->
