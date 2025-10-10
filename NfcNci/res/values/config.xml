@@ -21,7 +21,8 @@
     <!-- List of SKUs where Secure NFC functionality is supported -->
     <string-array name="config_skuSupportsSecureNfc" translatable="false" />
     <!-- Set true if Secure NFC functionality supported for all SKUs -->
-    <bool name="enable_secure_nfc_support">false</bool>
+    <!-- Modified by yingsen.zhang T2M 20251010 for FPSW-304 -->
+    <bool name="enable_secure_nfc_support">true</bool>
     <!-- NFC blocking alert notification link uri string -->
     <string name="antenna_blocked_alert_link" translatable="false" />
     <!-- NFC Antenna Location API -->
