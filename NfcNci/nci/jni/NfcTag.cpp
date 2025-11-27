@@ -1794,3 +1794,5 @@ bool NfcTag::isReselecting() { return mIsReselecting; }
 **
 *******************************************************************************/
 void NfcTag::setReselect(bool isReselecting) { mIsReselecting = isReselecting; }
+
+void NfcTag::resetNdefDetectionTimedOut() { mNdefDetectionTimedOut = false; }

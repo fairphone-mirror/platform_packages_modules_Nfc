@@ -502,6 +502,8 @@ class NfcTag {
   *******************************************************************************/
   int getNumDiscNtf();
 
+  void resetNdefDetectionTimedOut();
+
  private:
   std::vector<int> mTechnologyTimeoutsTable;
   std::vector<int> mTechnologyDefaultTimeoutsTable;

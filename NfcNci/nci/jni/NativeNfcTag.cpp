@@ -829,6 +829,15 @@ static jint nativeNfcTag_doReconnect(JNIEnv*, jobject) {
     goto TheEnd;
   }
 
+  if (NfcConfig::getUnsigned(NAME_RESET_NDEF_DETECTION_TIMEOUT, 0) == 1) {
+    // Clear NDEF detection tiemout flag to enable future
+    // attemtps at reselection
+    natTag.resetNdefDetectionTimedOut();
+    LOG(DEBUG) << StringPrintf(
+      "%s: Clear NDEF detection tiemout flag to enable future attemtps at reselection",
+      __func__);
+  }
+
   // this is only supported for type 2 or 4 (ISO_DEP) tags
   if (sCurrentConnectedTargetProtocol == NFA_PROTOCOL_ISO_DEP) {
     sCurrentConnectedTargetType = TARGET_TYPE_ISO14443_4;

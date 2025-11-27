@@ -73,6 +73,8 @@
 #define NAME_DEFAULT_NDEF_NFCEE_ROUTE "DEFAULT_NDEF_NFCEE_ROUTE"
 #define NAME_T4T_NFCEE_ENABLE "T4T_NFCEE_ENABLE"
 
+#define NAME_RESET_NDEF_DETECTION_TIMEOUT "RESET_NDEF_DETECTION_TIMEOUT"
+
 class NfcConfig {
  public:
   static bool hasKey(const std::string& key);
